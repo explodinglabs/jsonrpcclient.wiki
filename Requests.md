@@ -1,4 +1,4 @@
-Requests client.
+Using the [Requests](https://requests.readthedocs.io/en/latest/) library.
 
 ```py
 import logging

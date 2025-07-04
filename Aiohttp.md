@@ -16,6 +16,7 @@ async def main() -> None:
             "http://localhost:5000", json=request("ping")
         ) as response:
             parsed = parse(await response.json())
+            # In Python 3.10+ use `match` syntax here instead of isinstance
             if isinstance(parsed, Ok):
                 print(parsed.result)
             elif isinstance(parsed, Error):

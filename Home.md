@@ -1,4 +1,3 @@
-# Welcome to the Jsonrpclient Community Wiki
+# Jsonrpcclient Wiki
 
-This is a collection of examples using various frameworks, libraries and
-transport protocols.
+This is a collection of pages showing how to use Jsonrpcclient with various frameworks, libraries and transport protocols.

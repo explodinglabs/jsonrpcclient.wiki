@@ -18,7 +18,7 @@ async def main() -> None:
             parsed = parse(await response.json())
             if isinstance(parsed, Ok):
                 print(parsed.result)
-            elif isinstance(parse, Error):
+            elif isinstance(parsed, Error):
                 logging.error(parsed.message)
 
 

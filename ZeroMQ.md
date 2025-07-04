@@ -18,3 +18,5 @@ if isinstance(response, Ok):
 else:
     logging.error(response.message)
 ```
+
+Reference: [JSON-RPC in ZeroMQ](https://explodinglabs.github.io/jsonrpc/zeromq).
